@@ -8,17 +8,17 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="page">
-  <div class="header">
+  <header class="header">
     <img src="./eisenhower-matrix.jpg" class="header__image">
     <a class="header__more-info"
        href="https://goal-life.com/page/method/matrix-eisenhower"
     >
       Want more details?
     </a>
-  </div>
-  <div class="main">
-    <div class="add-item">
-      <label class="add-item__title">Add Item</label>
+  </header>
+  <main class="main">
+    <section class="add-item">
+      <h1 class="add-item__title">Add Item</h1>
       <div class="add-item__wrapper">
         <input
           class="add-item__new-task task input input-text"
@@ -26,13 +26,13 @@
         >
         <button class="add-item__button button">Add</button>
       </div>
-    </div>
-    <div class="todo">
+    </section>
+    <section class="todo">
       <h3 class="subtitle">Todo</h3>
       <ul class="task-list todo__incomplete-tasks">
         <li class="task-list__item">
           <input type="checkbox" class="input input-checkbox">
-          <label class="task label">Pay Bills</label>
+          <span class="task label">Pay Bills</span>
           <input type="text" class="task input input-text">
           <button class="edit button">Edit</button>
           <button class="delete button">
@@ -41,7 +41,7 @@
         </li>
         <li class="task-list__item task-list__item_edit-mode">
           <input type="checkbox" class="input input-checkbox">
-          <label class="task label">Go Shopping</label>
+          <span class="task label">Go Shopping</span>
           <input
             type="text"
             value="Go Shopping"
@@ -53,13 +53,13 @@
           </button>
         </li>
       </ul>
-    </div>
-    <div class="done">
+    </section>
+    <section class="done">
       <h3 class="subtitle">Completed</h3>
       <ul class="task-list done__completed-tasks">
         <li class="task-list__item">
           <input type="checkbox" class="input input-checkbox" checked>
-          <label class="task label">See the Doctor</label>
+          <span class="task label">See the Doctor</span>
           <input type="text" class="task input input-text">
           <button class="edit button">Edit</button>
           <button class="delete button">
@@ -67,8 +67,8 @@
           </button>
         </li>
       </ul>
-    </div>
-  </div>
+    </section>
+  </main>
   <script src="app.js"></script>
 </body>
 </html>
